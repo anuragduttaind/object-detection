@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Notebook output and downloaded files
+notebooks/bw.jpg
+data/cars.xml
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
