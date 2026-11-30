@@ -5,6 +5,7 @@ Face, eye, pedestrian, and car detection in images, video files, and a live webc
 <p align="center">
   <img src="images/pedestrian-detection.png" alt="Pedestrian detection on a sample video with the full-body Haar cascade" width="600">
 </p>
+
 ## Overview
 This project is a Jupyter notebook that starts with basic image handling in OpenCV (read, display, resize, grayscale, save). It then uses pre-trained detectors to find objects. Haar cascade classifiers find faces, eyes, full bodies, and cars. The HOG + linear SVM people detector finds pedestrians in the webcam feed. No model is trained in this project.
 
@@ -20,9 +21,11 @@ This project is a Jupyter notebook that starts with basic image handling in Open
 <p align="center">
   <img src="images/face-eye-detection.png" alt="Face and eye detection on the sample image" width="600">
 </p>
+
 <p align="center">
   <img src="images/car-detection.png" alt="Car detection on a sample traffic video" width="600">
 </p>
+
 Haar cascades are fast but not very accurate. They miss some objects and give false boxes, and the results depend on the `scaleFactor` and `minNeighbors` values. For example, in the pedestrian frame at the top, one person is not detected. On the car video, `scaleFactor=1.4` gave at least one box in only 79 of 750 frames, so the notebook uses `1.1`, which gives boxes in 742 of 750 frames.
 
 ## Approach
@@ -43,7 +46,6 @@ Haar cascades are fast but not very accurate. They miss some objects and give fa
 ├── notebooks/
 │   └── object-detection.ipynb
 ├── requirements.txt
-├── LICENSE
 └── README.md
 ```
 
